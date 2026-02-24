@@ -1,0 +1,1092 @@
+2026-02-08 06:04:54 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":1,"right_eye_score":100,"left_eye_score":100,"status":"normal"}
+
+2026-02-08 06:04:54 - Parsed data: profile_id=1, test_id=1, right=100, left=100, status=normal
+2026-02-08 06:04:54 - SUCCESS: session_id=0
+
+2026-02-08 06:05:23 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":2,"right_eye_score":100,"left_eye_score":80,"status":"normal"}
+
+2026-02-08 06:05:23 - Parsed data: profile_id=1, test_id=2, right=100, left=80, status=normal
+2026-02-08 06:05:23 - SUCCESS: session_id=0
+
+2026-02-08 06:05:51 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":3,"right_eye_score":100,"left_eye_score":40,"status":"normal"}
+
+2026-02-08 06:05:51 - Parsed data: profile_id=1, test_id=3, right=100, left=40, status=normal
+2026-02-08 06:05:51 - SUCCESS: session_id=0
+
+2026-02-08 06:06:32 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":4,"right_eye_score":60,"left_eye_score":80,"status":"normal"}
+
+2026-02-08 06:06:32 - Parsed data: profile_id=1, test_id=4, right=60, left=80, status=normal
+2026-02-08 06:06:32 - SUCCESS: session_id=0
+
+2026-02-08 06:06:53 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":5,"right_eye_score":100,"left_eye_score":100,"status":"normal"}
+
+2026-02-08 06:06:53 - Parsed data: profile_id=1, test_id=5, right=100, left=100, status=normal
+2026-02-08 06:06:53 - SUCCESS: session_id=0
+
+2026-02-08 06:07:39 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":6,"right_eye_score":60,"left_eye_score":40,"status":"attention"}
+
+2026-02-08 06:07:39 - Parsed data: profile_id=1, test_id=6, right=60, left=40, status=attention
+2026-02-08 06:07:39 - SUCCESS: session_id=0
+
+2026-02-08 06:16:33 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":1,"right_eye_score":100,"left_eye_score":80,"status":"normal"}
+
+2026-02-08 06:16:33 - Parsed data: profile_id=1, test_id=1, right=100, left=80, status=normal
+2026-02-08 06:16:33 - SUCCESS: session_id=13
+
+2026-02-08 06:17:21 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":2,"right_eye_score":100,"left_eye_score":80,"status":"normal"}
+
+2026-02-08 06:17:21 - Parsed data: profile_id=1, test_id=2, right=100, left=80, status=normal
+2026-02-08 06:17:21 - SUCCESS: session_id=14
+
+2026-02-08 06:18:20 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":3,"right_eye_score":100,"left_eye_score":100,"status":"normal"}
+
+2026-02-08 06:18:20 - Parsed data: profile_id=1, test_id=3, right=100, left=100, status=normal
+2026-02-08 06:18:20 - SUCCESS: session_id=15
+
+2026-02-08 06:18:54 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":4,"right_eye_score":80,"left_eye_score":80,"status":"normal"}
+
+2026-02-08 06:18:54 - Parsed data: profile_id=1, test_id=4, right=80, left=80, status=normal
+2026-02-08 06:18:54 - SUCCESS: session_id=16
+
+2026-02-08 06:19:13 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":5,"right_eye_score":100,"left_eye_score":100,"status":"normal"}
+
+2026-02-08 06:19:13 - Parsed data: profile_id=1, test_id=5, right=100, left=100, status=normal
+2026-02-08 06:19:13 - SUCCESS: session_id=17
+
+2026-02-08 06:19:36 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":6,"right_eye_score":100,"left_eye_score":100,"status":"normal"}
+
+2026-02-08 06:19:36 - Parsed data: profile_id=1, test_id=6, right=100, left=100, status=normal
+2026-02-08 06:19:36 - SUCCESS: session_id=18
+
+2026-02-08 18:20:49 - Request received
+Method: POST
+Raw data: {"profile_id":2,"test_id":1,"right_eye_score":40,"left_eye_score":100,"status":"normal"}
+
+2026-02-08 18:20:49 - Parsed data: profile_id=2, test_id=1, right=40, left=100, status=normal
+2026-02-08 18:20:49 - SUCCESS: session_id=19
+
+2026-02-08 18:21:10 - Request received
+Method: POST
+Raw data: {"profile_id":2,"test_id":2,"right_eye_score":20,"left_eye_score":40,"status":"critical"}
+
+2026-02-08 18:21:10 - Parsed data: profile_id=2, test_id=2, right=20, left=40, status=critical
+2026-02-08 18:21:10 - SUCCESS: session_id=20
+
+2026-02-08 18:21:35 - Request received
+Method: POST
+Raw data: {"profile_id":2,"test_id":3,"right_eye_score":60,"left_eye_score":100,"status":"normal"}
+
+2026-02-08 18:21:35 - Parsed data: profile_id=2, test_id=3, right=60, left=100, status=normal
+2026-02-08 18:21:35 - SUCCESS: session_id=21
+
+2026-02-08 18:22:12 - Request received
+Method: POST
+Raw data: {"profile_id":2,"test_id":4,"right_eye_score":80,"left_eye_score":100,"status":"normal"}
+
+2026-02-08 18:22:12 - Parsed data: profile_id=2, test_id=4, right=80, left=100, status=normal
+2026-02-08 18:22:12 - SUCCESS: session_id=22
+
+2026-02-08 18:22:31 - Request received
+Method: POST
+Raw data: {"profile_id":2,"test_id":5,"right_eye_score":100,"left_eye_score":100,"status":"normal"}
+
+2026-02-08 18:22:31 - Parsed data: profile_id=2, test_id=5, right=100, left=100, status=normal
+2026-02-08 18:22:31 - SUCCESS: session_id=23
+
+2026-02-08 18:22:59 - Request received
+Method: POST
+Raw data: {"profile_id":2,"test_id":6,"right_eye_score":80,"left_eye_score":40,"status":"attention"}
+
+2026-02-08 18:22:59 - Parsed data: profile_id=2, test_id=6, right=80, left=40, status=attention
+2026-02-08 18:22:59 - SUCCESS: session_id=24
+
+2026-02-08 18:25:18 - Request received
+Method: POST
+Raw data: {"profile_id":2,"test_id":1,"right_eye_score":40,"left_eye_score":20,"status":"critical"}
+
+2026-02-08 18:25:18 - Parsed data: profile_id=2, test_id=1, right=40, left=20, status=critical
+2026-02-08 18:25:18 - SUCCESS: session_id=25
+
+2026-02-08 18:25:48 - Request received
+Method: POST
+Raw data: {"profile_id":2,"test_id":6,"right_eye_score":100,"left_eye_score":100,"status":"normal"}
+
+2026-02-08 18:25:48 - Parsed data: profile_id=2, test_id=6, right=100, left=100, status=normal
+2026-02-08 18:25:48 - SUCCESS: session_id=26
+
+2026-02-08 18:26:20 - Request received
+Method: POST
+Raw data: {"profile_id":2,"test_id":1,"right_eye_score":100,"left_eye_score":100,"status":"normal"}
+
+2026-02-08 18:26:20 - Parsed data: profile_id=2, test_id=1, right=100, left=100, status=normal
+2026-02-08 18:26:20 - SUCCESS: session_id=27
+
+2026-02-08 18:26:48 - Request received
+Method: POST
+Raw data: {"profile_id":2,"test_id":2,"right_eye_score":100,"left_eye_score":100,"status":"normal"}
+
+2026-02-08 18:26:48 - Parsed data: profile_id=2, test_id=2, right=100, left=100, status=normal
+2026-02-08 18:26:48 - SUCCESS: session_id=28
+
+2026-02-08 18:27:27 - Request received
+Method: POST
+Raw data: {"profile_id":2,"test_id":3,"right_eye_score":80,"left_eye_score":100,"status":"normal"}
+
+2026-02-08 18:27:27 - Parsed data: profile_id=2, test_id=3, right=80, left=100, status=normal
+2026-02-08 18:27:27 - SUCCESS: session_id=29
+
+2026-02-08 18:27:55 - Request received
+Method: POST
+Raw data: {"profile_id":2,"test_id":4,"right_eye_score":100,"left_eye_score":100,"status":"normal"}
+
+2026-02-08 18:27:55 - Parsed data: profile_id=2, test_id=4, right=100, left=100, status=normal
+2026-02-08 18:27:55 - SUCCESS: session_id=30
+
+2026-02-08 18:28:40 - Request received
+Method: POST
+Raw data: {"profile_id":2,"test_id":5,"right_eye_score":100,"left_eye_score":100,"status":"normal"}
+
+2026-02-08 18:28:40 - Parsed data: profile_id=2, test_id=5, right=100, left=100, status=normal
+2026-02-08 18:28:40 - SUCCESS: session_id=31
+
+2026-02-08 18:29:01 - Request received
+Method: POST
+Raw data: {"profile_id":2,"test_id":6,"right_eye_score":100,"left_eye_score":100,"status":"normal"}
+
+2026-02-08 18:29:01 - Parsed data: profile_id=2, test_id=6, right=100, left=100, status=normal
+2026-02-08 18:29:01 - SUCCESS: session_id=32
+
+2026-02-08 18:36:47 - Request received
+Method: POST
+Raw data: {"profile_id":2,"test_id":1,"right_eye_score":80,"left_eye_score":80,"status":"normal"}
+
+2026-02-08 18:36:47 - Parsed data: profile_id=2, test_id=1, right=80, left=80, status=normal
+2026-02-08 18:36:47 - SUCCESS: session_id=33
+
+2026-02-08 18:37:11 - Request received
+Method: POST
+Raw data: {"profile_id":2,"test_id":2,"right_eye_score":100,"left_eye_score":40,"status":"normal"}
+
+2026-02-08 18:37:11 - Parsed data: profile_id=2, test_id=2, right=100, left=40, status=normal
+2026-02-08 18:37:11 - SUCCESS: session_id=34
+
+2026-02-08 18:37:35 - Request received
+Method: POST
+Raw data: {"profile_id":2,"test_id":3,"right_eye_score":40,"left_eye_score":100,"status":"normal"}
+
+2026-02-08 18:37:35 - Parsed data: profile_id=2, test_id=3, right=40, left=100, status=normal
+2026-02-08 18:37:35 - SUCCESS: session_id=35
+
+2026-02-08 18:37:58 - Request received
+Method: POST
+Raw data: {"profile_id":2,"test_id":4,"right_eye_score":80,"left_eye_score":40,"status":"attention"}
+
+2026-02-08 18:37:58 - Parsed data: profile_id=2, test_id=4, right=80, left=40, status=attention
+2026-02-08 18:37:58 - SUCCESS: session_id=36
+
+2026-02-08 18:38:17 - Request received
+Method: POST
+Raw data: {"profile_id":2,"test_id":5,"right_eye_score":100,"left_eye_score":100,"status":"normal"}
+
+2026-02-08 18:38:17 - Parsed data: profile_id=2, test_id=5, right=100, left=100, status=normal
+2026-02-08 18:38:17 - SUCCESS: session_id=37
+
+2026-02-08 18:38:37 - Request received
+Method: POST
+Raw data: {"profile_id":2,"test_id":6,"right_eye_score":60,"left_eye_score":60,"status":"attention"}
+
+2026-02-08 18:38:37 - Parsed data: profile_id=2, test_id=6, right=60, left=60, status=attention
+2026-02-08 18:38:37 - SUCCESS: session_id=38
+
+2026-02-08 19:18:49 - Request received
+Method: POST
+Raw data: {"profile_id":2,"test_id":1,"right_eye_score":100,"left_eye_score":100,"status":"normal"}
+
+2026-02-08 19:18:49 - Parsed data: profile_id=2, test_id=1, right=100, left=100, status=normal
+2026-02-08 19:18:49 - SUCCESS: session_id=39
+
+2026-02-08 19:19:16 - Request received
+Method: POST
+Raw data: {"profile_id":2,"test_id":2,"right_eye_score":0,"left_eye_score":40,"status":"critical"}
+
+2026-02-08 19:19:16 - Parsed data: profile_id=2, test_id=2, right=0, left=40, status=critical
+2026-02-08 19:19:16 - SUCCESS: session_id=40
+
+2026-02-08 19:20:37 - Request received
+Method: POST
+Raw data: {"profile_id":2,"test_id":3,"right_eye_score":100,"left_eye_score":0,"status":"attention"}
+
+2026-02-08 19:20:37 - Parsed data: profile_id=2, test_id=3, right=100, left=0, status=attention
+2026-02-08 19:20:37 - SUCCESS: session_id=41
+
+2026-02-08 19:31:46 - Request received
+Method: POST
+Raw data: {"profile_id":2,"test_id":4,"right_eye_score":20,"left_eye_score":40,"status":"critical"}
+
+2026-02-08 19:31:46 - Parsed data: profile_id=2, test_id=4, right=20, left=40, status=critical
+2026-02-08 19:31:46 - SUCCESS: session_id=42
+
+2026-02-08 20:43:04 - Request received
+Method: POST
+Raw data: {"profile_id":3,"test_id":1,"right_eye_score":60,"left_eye_score":80,"status":"normal"}
+
+2026-02-08 20:43:04 - Parsed data: profile_id=3, test_id=1, right=60, left=80, status=normal
+2026-02-08 20:43:04 - SUCCESS: session_id=43
+
+2026-02-08 20:44:20 - Request received
+Method: POST
+Raw data: {"profile_id":3,"test_id":2,"right_eye_score":40,"left_eye_score":40,"status":"critical"}
+
+2026-02-08 20:44:20 - Parsed data: profile_id=3, test_id=2, right=40, left=40, status=critical
+2026-02-08 20:44:20 - SUCCESS: session_id=44
+
+2026-02-08 20:44:38 - Request received
+Method: POST
+Raw data: {"profile_id":3,"test_id":3,"right_eye_score":40,"left_eye_score":20,"status":"critical"}
+
+2026-02-08 20:44:38 - Parsed data: profile_id=3, test_id=3, right=40, left=20, status=critical
+2026-02-08 20:44:38 - SUCCESS: session_id=45
+
+2026-02-08 20:44:55 - Request received
+Method: POST
+Raw data: {"profile_id":3,"test_id":4,"right_eye_score":40,"left_eye_score":40,"status":"critical"}
+
+2026-02-08 20:44:55 - Parsed data: profile_id=3, test_id=4, right=40, left=40, status=critical
+2026-02-08 20:44:55 - SUCCESS: session_id=46
+
+2026-02-08 20:45:12 - Request received
+Method: POST
+Raw data: {"profile_id":3,"test_id":5,"right_eye_score":100,"left_eye_score":100,"status":"normal"}
+
+2026-02-08 20:45:12 - Parsed data: profile_id=3, test_id=5, right=100, left=100, status=normal
+2026-02-08 20:45:12 - SUCCESS: session_id=47
+
+2026-02-08 20:45:32 - Request received
+Method: POST
+Raw data: {"profile_id":3,"test_id":6,"right_eye_score":40,"left_eye_score":80,"status":"attention"}
+
+2026-02-08 20:45:32 - Parsed data: profile_id=3, test_id=6, right=40, left=80, status=attention
+2026-02-08 20:45:32 - SUCCESS: session_id=48
+
+2026-02-08 21:25:37 - Request received
+Method: POST
+Raw data: {"profile_id":4,"test_id":1,"right_eye_score":100,"left_eye_score":100,"status":"normal"}
+
+2026-02-08 21:25:37 - Parsed data: profile_id=4, test_id=1, right=100, left=100, status=normal
+2026-02-08 21:25:37 - SUCCESS: session_id=49
+
+2026-02-08 21:26:02 - Request received
+Method: POST
+Raw data: {"profile_id":4,"test_id":2,"right_eye_score":80,"left_eye_score":60,"status":"normal"}
+
+2026-02-08 21:26:02 - Parsed data: profile_id=4, test_id=2, right=80, left=60, status=normal
+2026-02-08 21:26:02 - SUCCESS: session_id=50
+
+2026-02-08 21:26:28 - Request received
+Method: POST
+Raw data: {"profile_id":4,"test_id":3,"right_eye_score":100,"left_eye_score":100,"status":"normal"}
+
+2026-02-08 21:26:28 - Parsed data: profile_id=4, test_id=3, right=100, left=100, status=normal
+2026-02-08 21:26:28 - SUCCESS: session_id=51
+
+2026-02-08 21:26:57 - Request received
+Method: POST
+Raw data: {"profile_id":4,"test_id":4,"right_eye_score":100,"left_eye_score":100,"status":"normal"}
+
+2026-02-08 21:26:57 - Parsed data: profile_id=4, test_id=4, right=100, left=100, status=normal
+2026-02-08 21:26:57 - SUCCESS: session_id=52
+
+2026-02-08 21:27:22 - Request received
+Method: POST
+Raw data: {"profile_id":4,"test_id":5,"right_eye_score":100,"left_eye_score":100,"status":"normal"}
+
+2026-02-08 21:27:22 - Parsed data: profile_id=4, test_id=5, right=100, left=100, status=normal
+2026-02-08 21:27:22 - SUCCESS: session_id=53
+
+2026-02-08 21:27:47 - Request received
+Method: POST
+Raw data: {"profile_id":4,"test_id":6,"right_eye_score":80,"left_eye_score":60,"status":"normal"}
+
+2026-02-08 21:27:47 - Parsed data: profile_id=4, test_id=6, right=80, left=60, status=normal
+2026-02-08 21:27:47 - SUCCESS: session_id=54
+
+2026-02-09 03:40:45 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":1,"right_eye_score":60,"left_eye_score":80,"status":"normal"}
+
+2026-02-09 03:40:45 - Parsed data: profile_id=1, test_id=1, right=60, left=80, status=normal
+2026-02-09 03:40:45 - SUCCESS: session_id=55
+
+2026-02-09 03:41:12 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":2,"right_eye_score":100,"left_eye_score":60,"status":"normal"}
+
+2026-02-09 03:41:12 - Parsed data: profile_id=1, test_id=2, right=100, left=60, status=normal
+2026-02-09 03:41:12 - SUCCESS: session_id=56
+
+2026-02-09 03:41:41 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":3,"right_eye_score":80,"left_eye_score":100,"status":"normal"}
+
+2026-02-09 03:41:41 - Parsed data: profile_id=1, test_id=3, right=80, left=100, status=normal
+2026-02-09 03:41:41 - SUCCESS: session_id=57
+
+2026-02-09 03:42:13 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":4,"right_eye_score":100,"left_eye_score":80,"status":"normal"}
+
+2026-02-09 03:42:13 - Parsed data: profile_id=1, test_id=4, right=100, left=80, status=normal
+2026-02-09 03:42:13 - SUCCESS: session_id=58
+
+2026-02-09 03:42:31 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":5,"right_eye_score":100,"left_eye_score":100,"status":"normal"}
+
+2026-02-09 03:42:31 - Parsed data: profile_id=1, test_id=5, right=100, left=100, status=normal
+2026-02-09 03:42:31 - SUCCESS: session_id=59
+
+2026-02-09 03:42:57 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":6,"right_eye_score":100,"left_eye_score":100,"status":"normal"}
+
+2026-02-09 03:42:57 - Parsed data: profile_id=1, test_id=6, right=100, left=100, status=normal
+2026-02-09 03:42:57 - SUCCESS: session_id=60
+
+2026-02-09 04:36:33 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":1,"right_eye_score":100,"left_eye_score":80,"status":"normal"}
+
+2026-02-09 04:36:33 - Parsed data: profile_id=1, test_id=1, right=100, left=80, status=normal
+2026-02-09 04:36:33 - SUCCESS: session_id=61
+
+2026-02-09 04:37:26 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":2,"right_eye_score":60,"left_eye_score":100,"status":"normal"}
+
+2026-02-09 04:37:26 - Parsed data: profile_id=1, test_id=2, right=60, left=100, status=normal
+2026-02-09 04:37:26 - SUCCESS: session_id=62
+
+2026-02-09 04:38:09 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":3,"right_eye_score":80,"left_eye_score":100,"status":"normal"}
+
+2026-02-09 04:38:09 - Parsed data: profile_id=1, test_id=3, right=80, left=100, status=normal
+2026-02-09 04:38:09 - SUCCESS: session_id=63
+
+2026-02-09 04:39:27 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":4,"right_eye_score":100,"left_eye_score":80,"status":"normal"}
+
+2026-02-09 04:39:27 - Parsed data: profile_id=1, test_id=4, right=100, left=80, status=normal
+2026-02-09 04:39:27 - SUCCESS: session_id=64
+
+2026-02-09 04:40:16 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":5,"right_eye_score":100,"left_eye_score":100,"status":"normal"}
+
+2026-02-09 04:40:16 - Parsed data: profile_id=1, test_id=5, right=100, left=100, status=normal
+2026-02-09 04:40:16 - SUCCESS: session_id=65
+
+2026-02-09 04:41:22 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":6,"right_eye_score":100,"left_eye_score":100,"status":"normal"}
+
+2026-02-09 04:41:22 - Parsed data: profile_id=1, test_id=6, right=100, left=100, status=normal
+2026-02-09 04:41:22 - SUCCESS: session_id=66
+
+2026-02-09 06:21:33 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":1,"right_eye_score":40,"left_eye_score":20,"status":"critical"}
+
+2026-02-09 06:21:33 - Parsed data: profile_id=1, test_id=1, right=40, left=20, status=critical
+2026-02-09 06:21:33 - SUCCESS: session_id=67
+
+2026-02-09 06:22:06 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":2,"right_eye_score":20,"left_eye_score":20,"status":"critical"}
+
+2026-02-09 06:22:06 - Parsed data: profile_id=1, test_id=2, right=20, left=20, status=critical
+2026-02-09 06:22:06 - SUCCESS: session_id=68
+
+2026-02-09 06:22:26 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":3,"right_eye_score":60,"left_eye_score":40,"status":"attention"}
+
+2026-02-09 06:22:26 - Parsed data: profile_id=1, test_id=3, right=60, left=40, status=attention
+2026-02-09 06:22:26 - SUCCESS: session_id=69
+
+2026-02-09 06:22:44 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":4,"right_eye_score":40,"left_eye_score":0,"status":"critical"}
+
+2026-02-09 06:22:44 - Parsed data: profile_id=1, test_id=4, right=40, left=0, status=critical
+2026-02-09 06:22:44 - SUCCESS: session_id=70
+
+2026-02-09 06:23:04 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":5,"right_eye_score":80,"left_eye_score":60,"status":"normal"}
+
+2026-02-09 06:23:04 - Parsed data: profile_id=1, test_id=5, right=80, left=60, status=normal
+2026-02-09 06:23:04 - SUCCESS: session_id=71
+
+2026-02-09 06:23:26 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":6,"right_eye_score":20,"left_eye_score":40,"status":"critical"}
+
+2026-02-09 06:23:26 - Parsed data: profile_id=1, test_id=6, right=20, left=40, status=critical
+2026-02-09 06:23:26 - SUCCESS: session_id=72
+
+2026-02-09 06:51:09 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":1,"right_eye_score":0,"left_eye_score":0,"status":"critical"}
+
+2026-02-09 06:51:09 - Parsed data: profile_id=1, test_id=1, right=0, left=0, status=critical
+2026-02-09 06:51:09 - SUCCESS: session_id=73
+
+2026-02-09 06:51:27 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":2,"right_eye_score":40,"left_eye_score":20,"status":"critical"}
+
+2026-02-09 06:51:27 - Parsed data: profile_id=1, test_id=2, right=40, left=20, status=critical
+2026-02-09 06:51:27 - SUCCESS: session_id=74
+
+2026-02-09 06:51:45 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":3,"right_eye_score":20,"left_eye_score":20,"status":"critical"}
+
+2026-02-09 06:51:45 - Parsed data: profile_id=1, test_id=3, right=20, left=20, status=critical
+2026-02-09 06:51:45 - SUCCESS: session_id=75
+
+2026-02-09 06:52:03 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":4,"right_eye_score":0,"left_eye_score":20,"status":"critical"}
+
+2026-02-09 06:52:03 - Parsed data: profile_id=1, test_id=4, right=0, left=20, status=critical
+2026-02-09 06:52:03 - SUCCESS: session_id=76
+
+2026-02-09 06:52:21 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":5,"right_eye_score":40,"left_eye_score":40,"status":"critical"}
+
+2026-02-09 06:52:21 - Parsed data: profile_id=1, test_id=5, right=40, left=40, status=critical
+2026-02-09 06:52:21 - SUCCESS: session_id=77
+
+2026-02-09 06:52:41 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":6,"right_eye_score":0,"left_eye_score":0,"status":"critical"}
+
+2026-02-09 06:52:41 - Parsed data: profile_id=1, test_id=6, right=0, left=0, status=critical
+2026-02-09 06:52:41 - SUCCESS: session_id=78
+
+2026-02-09 07:21:01 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":1,"right_eye_score":60,"left_eye_score":80,"status":"normal"}
+
+2026-02-09 07:21:01 - Parsed data: profile_id=1, test_id=1, right=60, left=80, status=normal
+2026-02-09 07:21:01 - SUCCESS: session_id=79
+
+2026-02-09 07:22:07 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":2,"right_eye_score":60,"left_eye_score":60,"status":"attention"}
+
+2026-02-09 07:22:07 - Parsed data: profile_id=1, test_id=2, right=60, left=60, status=attention
+2026-02-09 07:22:07 - SUCCESS: session_id=80
+
+2026-02-09 07:22:47 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":3,"right_eye_score":60,"left_eye_score":40,"status":"attention"}
+
+2026-02-09 07:22:47 - Parsed data: profile_id=1, test_id=3, right=60, left=40, status=attention
+2026-02-09 07:22:47 - SUCCESS: session_id=81
+
+2026-02-09 07:23:22 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":4,"right_eye_score":60,"left_eye_score":0,"status":"critical"}
+
+2026-02-09 07:23:22 - Parsed data: profile_id=1, test_id=4, right=60, left=0, status=critical
+2026-02-09 07:23:22 - SUCCESS: session_id=82
+
+2026-02-09 07:23:58 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":5,"right_eye_score":100,"left_eye_score":40,"status":"normal"}
+
+2026-02-09 07:23:58 - Parsed data: profile_id=1, test_id=5, right=100, left=40, status=normal
+2026-02-09 07:23:58 - SUCCESS: session_id=83
+
+2026-02-09 07:24:47 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":6,"right_eye_score":100,"left_eye_score":100,"status":"normal"}
+
+2026-02-09 07:24:47 - Parsed data: profile_id=1, test_id=6, right=100, left=100, status=normal
+2026-02-09 07:24:47 - SUCCESS: session_id=84
+
+2026-02-09 07:31:42 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":1,"right_eye_score":0,"left_eye_score":20,"status":"critical"}
+
+2026-02-09 07:31:42 - Parsed data: profile_id=1, test_id=1, right=0, left=20, status=critical
+2026-02-09 07:31:42 - SUCCESS: session_id=85
+
+2026-02-09 07:31:59 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":2,"right_eye_score":20,"left_eye_score":20,"status":"critical"}
+
+2026-02-09 07:31:59 - Parsed data: profile_id=1, test_id=2, right=20, left=20, status=critical
+2026-02-09 07:31:59 - SUCCESS: session_id=86
+
+2026-02-09 07:32:18 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":3,"right_eye_score":20,"left_eye_score":20,"status":"critical"}
+
+2026-02-09 07:32:18 - Parsed data: profile_id=1, test_id=3, right=20, left=20, status=critical
+2026-02-09 07:32:18 - SUCCESS: session_id=87
+
+2026-02-09 07:32:36 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":4,"right_eye_score":0,"left_eye_score":40,"status":"critical"}
+
+2026-02-09 07:32:36 - Parsed data: profile_id=1, test_id=4, right=0, left=40, status=critical
+2026-02-09 07:32:36 - SUCCESS: session_id=88
+
+2026-02-09 07:32:56 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":5,"right_eye_score":40,"left_eye_score":40,"status":"critical"}
+
+2026-02-09 07:32:56 - Parsed data: profile_id=1, test_id=5, right=40, left=40, status=critical
+2026-02-09 07:32:56 - SUCCESS: session_id=89
+
+2026-02-09 07:33:16 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":6,"right_eye_score":100,"left_eye_score":40,"status":"normal"}
+
+2026-02-09 07:33:16 - Parsed data: profile_id=1, test_id=6, right=100, left=40, status=normal
+2026-02-09 07:33:16 - SUCCESS: session_id=90
+
+2026-02-09 07:42:11 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":1,"right_eye_score":20,"left_eye_score":0,"status":"critical"}
+
+2026-02-09 07:42:11 - Parsed data: profile_id=1, test_id=1, right=20, left=0, status=critical
+2026-02-09 07:42:11 - SUCCESS: session_id=91
+
+2026-02-09 07:42:29 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":2,"right_eye_score":0,"left_eye_score":60,"status":"critical"}
+
+2026-02-09 07:42:29 - Parsed data: profile_id=1, test_id=2, right=0, left=60, status=critical
+2026-02-09 07:42:29 - SUCCESS: session_id=92
+
+2026-02-09 07:42:45 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":3,"right_eye_score":60,"left_eye_score":40,"status":"attention"}
+
+2026-02-09 07:42:45 - Parsed data: profile_id=1, test_id=3, right=60, left=40, status=attention
+2026-02-09 07:42:45 - SUCCESS: session_id=93
+
+2026-02-09 07:43:02 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":4,"right_eye_score":60,"left_eye_score":60,"status":"attention"}
+
+2026-02-09 07:43:02 - Parsed data: profile_id=1, test_id=4, right=60, left=60, status=attention
+2026-02-09 07:43:02 - SUCCESS: session_id=94
+
+2026-02-09 07:43:21 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":5,"right_eye_score":40,"left_eye_score":40,"status":"critical"}
+
+2026-02-09 07:43:21 - Parsed data: profile_id=1, test_id=5, right=40, left=40, status=critical
+2026-02-09 07:43:21 - SUCCESS: session_id=95
+
+2026-02-09 07:43:43 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":6,"right_eye_score":40,"left_eye_score":60,"status":"attention"}
+
+2026-02-09 07:43:43 - Parsed data: profile_id=1, test_id=6, right=40, left=60, status=attention
+2026-02-09 07:43:43 - SUCCESS: session_id=96
+
+2026-02-09 07:57:50 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":1,"right_eye_score":20,"left_eye_score":0,"status":"critical"}
+
+2026-02-09 07:57:50 - Parsed data: profile_id=1, test_id=1, right=20, left=0, status=critical
+2026-02-09 07:57:50 - SUCCESS: session_id=97
+
+2026-02-09 07:58:10 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":2,"right_eye_score":0,"left_eye_score":40,"status":"critical"}
+
+2026-02-09 07:58:10 - Parsed data: profile_id=1, test_id=2, right=0, left=40, status=critical
+2026-02-09 07:58:10 - SUCCESS: session_id=98
+
+2026-02-09 07:58:30 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":3,"right_eye_score":20,"left_eye_score":0,"status":"critical"}
+
+2026-02-09 07:58:30 - Parsed data: profile_id=1, test_id=3, right=20, left=0, status=critical
+2026-02-09 07:58:30 - SUCCESS: session_id=99
+
+2026-02-09 07:58:51 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":4,"right_eye_score":40,"left_eye_score":20,"status":"critical"}
+
+2026-02-09 07:58:51 - Parsed data: profile_id=1, test_id=4, right=40, left=20, status=critical
+2026-02-09 07:58:51 - SUCCESS: session_id=100
+
+2026-02-09 07:59:16 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":5,"right_eye_score":40,"left_eye_score":40,"status":"critical"}
+
+2026-02-09 07:59:16 - Parsed data: profile_id=1, test_id=5, right=40, left=40, status=critical
+2026-02-09 07:59:16 - SUCCESS: session_id=101
+
+2026-02-09 08:00:59 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":6,"right_eye_score":40,"left_eye_score":0,"status":"critical"}
+
+2026-02-09 08:00:59 - Parsed data: profile_id=1, test_id=6, right=40, left=0, status=critical
+2026-02-09 08:00:59 - SUCCESS: session_id=102
+
+2026-02-09 09:20:33 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":1,"right_eye_score":20,"left_eye_score":40,"status":"critical"}
+
+2026-02-09 09:20:33 - Parsed data: profile_id=1, test_id=1, right=20, left=40, status=critical
+2026-02-09 09:20:33 - SUCCESS: session_id=103
+
+2026-02-09 09:20:51 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":2,"right_eye_score":40,"left_eye_score":20,"status":"critical"}
+
+2026-02-09 09:20:51 - Parsed data: profile_id=1, test_id=2, right=40, left=20, status=critical
+2026-02-09 09:20:51 - SUCCESS: session_id=104
+
+2026-02-09 09:21:08 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":3,"right_eye_score":20,"left_eye_score":0,"status":"critical"}
+
+2026-02-09 09:21:08 - Parsed data: profile_id=1, test_id=3, right=20, left=0, status=critical
+2026-02-09 09:21:08 - SUCCESS: session_id=105
+
+2026-02-09 09:21:26 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":4,"right_eye_score":60,"left_eye_score":40,"status":"attention"}
+
+2026-02-09 09:21:26 - Parsed data: profile_id=1, test_id=4, right=60, left=40, status=attention
+2026-02-09 09:21:26 - SUCCESS: session_id=106
+
+2026-02-09 09:21:46 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":5,"right_eye_score":60,"left_eye_score":40,"status":"attention"}
+
+2026-02-09 09:21:46 - Parsed data: profile_id=1, test_id=5, right=60, left=40, status=attention
+2026-02-09 09:21:46 - SUCCESS: session_id=107
+
+2026-02-09 09:22:52 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":1,"right_eye_score":40,"left_eye_score":80,"status":"attention"}
+
+2026-02-09 09:22:52 - Parsed data: profile_id=1, test_id=1, right=40, left=80, status=attention
+2026-02-09 09:22:52 - SUCCESS: session_id=108
+
+2026-02-09 09:23:13 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":2,"right_eye_score":40,"left_eye_score":20,"status":"critical"}
+
+2026-02-09 09:23:13 - Parsed data: profile_id=1, test_id=2, right=40, left=20, status=critical
+2026-02-09 09:23:13 - SUCCESS: session_id=109
+
+2026-02-09 09:23:31 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":3,"right_eye_score":40,"left_eye_score":0,"status":"critical"}
+
+2026-02-09 09:23:31 - Parsed data: profile_id=1, test_id=3, right=40, left=0, status=critical
+2026-02-09 09:23:31 - SUCCESS: session_id=110
+
+2026-02-09 09:24:00 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":4,"right_eye_score":80,"left_eye_score":40,"status":"attention"}
+
+2026-02-09 09:24:00 - Parsed data: profile_id=1, test_id=4, right=80, left=40, status=attention
+2026-02-09 09:24:00 - SUCCESS: session_id=111
+
+2026-02-09 09:24:22 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":5,"right_eye_score":60,"left_eye_score":100,"status":"normal"}
+
+2026-02-09 09:24:22 - Parsed data: profile_id=1, test_id=5, right=60, left=100, status=normal
+2026-02-09 09:24:22 - SUCCESS: session_id=112
+
+2026-02-09 09:25:05 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":6,"right_eye_score":100,"left_eye_score":100,"status":"normal"}
+
+2026-02-09 09:25:05 - Parsed data: profile_id=1, test_id=6, right=100, left=100, status=normal
+2026-02-09 09:25:05 - SUCCESS: session_id=113
+
+2026-02-09 09:41:18 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":1,"right_eye_score":40,"left_eye_score":20,"status":"critical"}
+
+2026-02-09 09:41:18 - Parsed data: profile_id=1, test_id=1, right=40, left=20, status=critical
+2026-02-09 09:41:18 - SUCCESS: session_id=114
+
+2026-02-09 09:41:38 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":2,"right_eye_score":20,"left_eye_score":40,"status":"critical"}
+
+2026-02-09 09:41:38 - Parsed data: profile_id=1, test_id=2, right=20, left=40, status=critical
+2026-02-09 09:41:38 - SUCCESS: session_id=115
+
+2026-02-09 09:41:56 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":3,"right_eye_score":20,"left_eye_score":20,"status":"critical"}
+
+2026-02-09 09:41:56 - Parsed data: profile_id=1, test_id=3, right=20, left=20, status=critical
+2026-02-09 09:41:56 - SUCCESS: session_id=116
+
+2026-02-09 09:42:13 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":4,"right_eye_score":40,"left_eye_score":0,"status":"critical"}
+
+2026-02-09 09:42:13 - Parsed data: profile_id=1, test_id=4, right=40, left=0, status=critical
+2026-02-09 09:42:13 - SUCCESS: session_id=117
+
+2026-02-09 09:42:33 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":5,"right_eye_score":40,"left_eye_score":40,"status":"critical"}
+
+2026-02-09 09:42:33 - Parsed data: profile_id=1, test_id=5, right=40, left=40, status=critical
+2026-02-09 09:42:33 - SUCCESS: session_id=118
+
+2026-02-09 09:42:53 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":6,"right_eye_score":20,"left_eye_score":40,"status":"critical"}
+
+2026-02-09 09:42:53 - Parsed data: profile_id=1, test_id=6, right=20, left=40, status=critical
+2026-02-09 09:42:53 - SUCCESS: session_id=119
+
+2026-02-09 09:54:50 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":1,"right_eye_score":20,"left_eye_score":0,"status":"critical"}
+
+2026-02-09 09:54:50 - Parsed data: profile_id=1, test_id=1, right=20, left=0, status=critical
+2026-02-09 09:54:50 - SUCCESS: session_id=120
+
+2026-02-09 09:55:07 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":2,"right_eye_score":40,"left_eye_score":40,"status":"critical"}
+
+2026-02-09 09:55:07 - Parsed data: profile_id=1, test_id=2, right=40, left=40, status=critical
+2026-02-09 09:55:07 - SUCCESS: session_id=121
+
+2026-02-09 09:55:23 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":3,"right_eye_score":0,"left_eye_score":60,"status":"critical"}
+
+2026-02-09 09:55:23 - Parsed data: profile_id=1, test_id=3, right=0, left=60, status=critical
+2026-02-09 09:55:24 - SUCCESS: session_id=122
+
+2026-02-09 09:55:42 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":4,"right_eye_score":20,"left_eye_score":20,"status":"critical"}
+
+2026-02-09 09:55:42 - Parsed data: profile_id=1, test_id=4, right=20, left=20, status=critical
+2026-02-09 09:55:42 - SUCCESS: session_id=123
+
+2026-02-09 09:56:02 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":5,"right_eye_score":40,"left_eye_score":40,"status":"critical"}
+
+2026-02-09 09:56:02 - Parsed data: profile_id=1, test_id=5, right=40, left=40, status=critical
+2026-02-09 09:56:02 - SUCCESS: session_id=124
+
+2026-02-09 09:56:22 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":6,"right_eye_score":40,"left_eye_score":40,"status":"critical"}
+
+2026-02-09 09:56:22 - Parsed data: profile_id=1, test_id=6, right=40, left=40, status=critical
+2026-02-09 09:56:22 - SUCCESS: session_id=125
+
+2026-02-10 13:17:32 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":1,"right_eye_score":80,"left_eye_score":100,"status":"normal"}
+
+2026-02-10 13:17:32 - Parsed data: profile_id=1, test_id=1, right=80, left=100, status=normal
+2026-02-10 13:17:32 - SUCCESS: session_id=126
+
+2026-02-10 13:18:00 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":2,"right_eye_score":100,"left_eye_score":80,"status":"normal"}
+
+2026-02-10 13:18:00 - Parsed data: profile_id=1, test_id=2, right=100, left=80, status=normal
+2026-02-10 13:18:00 - SUCCESS: session_id=127
+
+2026-02-10 13:18:23 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":3,"right_eye_score":40,"left_eye_score":80,"status":"attention"}
+
+2026-02-10 13:18:23 - Parsed data: profile_id=1, test_id=3, right=40, left=80, status=attention
+2026-02-10 13:18:23 - SUCCESS: session_id=128
+
+2026-02-10 13:18:50 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":4,"right_eye_score":40,"left_eye_score":0,"status":"critical"}
+
+2026-02-10 13:18:50 - Parsed data: profile_id=1, test_id=4, right=40, left=0, status=critical
+2026-02-10 13:18:51 - SUCCESS: session_id=129
+
+2026-02-10 13:19:09 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":5,"right_eye_score":0,"left_eye_score":0,"status":"critical"}
+
+2026-02-10 13:19:09 - Parsed data: profile_id=1, test_id=5, right=0, left=0, status=critical
+2026-02-10 13:19:09 - SUCCESS: session_id=130
+
+2026-02-10 13:19:30 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":6,"right_eye_score":20,"left_eye_score":40,"status":"critical"}
+
+2026-02-10 13:19:30 - Parsed data: profile_id=1, test_id=6, right=20, left=40, status=critical
+2026-02-10 13:19:30 - SUCCESS: session_id=131
+
+2026-02-10 14:01:20 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":1,"right_eye_score":20,"left_eye_score":20,"status":"critical"}
+
+2026-02-10 14:01:20 - Parsed data: profile_id=1, test_id=1, right=20, left=20, status=critical
+2026-02-10 14:01:20 - SUCCESS: session_id=132
+
+2026-02-10 14:01:38 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":2,"right_eye_score":20,"left_eye_score":40,"status":"critical"}
+
+2026-02-10 14:01:38 - Parsed data: profile_id=1, test_id=2, right=20, left=40, status=critical
+2026-02-10 14:01:38 - SUCCESS: session_id=133
+
+2026-02-10 14:01:56 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":3,"right_eye_score":20,"left_eye_score":40,"status":"critical"}
+
+2026-02-10 14:01:56 - Parsed data: profile_id=1, test_id=3, right=20, left=40, status=critical
+2026-02-10 14:01:56 - SUCCESS: session_id=134
+
+2026-02-10 14:02:13 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":4,"right_eye_score":40,"left_eye_score":0,"status":"critical"}
+
+2026-02-10 14:02:13 - Parsed data: profile_id=1, test_id=4, right=40, left=0, status=critical
+2026-02-10 14:02:13 - SUCCESS: session_id=135
+
+2026-02-10 14:02:31 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":5,"right_eye_score":60,"left_eye_score":40,"status":"attention"}
+
+2026-02-10 14:02:31 - Parsed data: profile_id=1, test_id=5, right=60, left=40, status=attention
+2026-02-10 14:02:31 - SUCCESS: session_id=136
+
+2026-02-10 14:02:48 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":6,"right_eye_score":40,"left_eye_score":40,"status":"critical"}
+
+2026-02-10 14:02:48 - Parsed data: profile_id=1, test_id=6, right=40, left=40, status=critical
+2026-02-10 14:02:48 - SUCCESS: session_id=137
+
+2026-02-10 14:17:31 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":1,"right_eye_score":0,"left_eye_score":60,"status":"critical"}
+
+2026-02-10 14:17:31 - Parsed data: profile_id=1, test_id=1, right=0, left=60, status=critical
+2026-02-10 14:17:31 - SUCCESS: session_id=138
+
+2026-02-10 14:17:53 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":2,"right_eye_score":20,"left_eye_score":0,"status":"critical"}
+
+2026-02-10 14:17:53 - Parsed data: profile_id=1, test_id=2, right=20, left=0, status=critical
+2026-02-10 14:17:53 - SUCCESS: session_id=139
+
+2026-02-10 14:18:10 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":3,"right_eye_score":0,"left_eye_score":20,"status":"critical"}
+
+2026-02-10 14:18:10 - Parsed data: profile_id=1, test_id=3, right=0, left=20, status=critical
+2026-02-10 14:18:10 - SUCCESS: session_id=140
+
+2026-02-10 14:18:30 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":4,"right_eye_score":20,"left_eye_score":40,"status":"critical"}
+
+2026-02-10 14:18:30 - Parsed data: profile_id=1, test_id=4, right=20, left=40, status=critical
+2026-02-10 14:18:30 - SUCCESS: session_id=141
+
+2026-02-10 14:18:49 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":5,"right_eye_score":20,"left_eye_score":0,"status":"critical"}
+
+2026-02-10 14:18:49 - Parsed data: profile_id=1, test_id=5, right=20, left=0, status=critical
+2026-02-10 14:18:49 - SUCCESS: session_id=142
+
+2026-02-10 14:19:16 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":6,"right_eye_score":100,"left_eye_score":100,"status":"normal"}
+
+2026-02-10 14:19:16 - Parsed data: profile_id=1, test_id=6, right=100, left=100, status=normal
+2026-02-10 14:19:16 - SUCCESS: session_id=143
+
+2026-02-10 14:31:15 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":1,"right_eye_score":20,"left_eye_score":20,"status":"critical"}
+
+2026-02-10 14:31:15 - Parsed data: profile_id=1, test_id=1, right=20, left=20, status=critical
+2026-02-10 14:31:15 - SUCCESS: session_id=144
+
+2026-02-10 14:31:33 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":2,"right_eye_score":0,"left_eye_score":20,"status":"critical"}
+
+2026-02-10 14:31:33 - Parsed data: profile_id=1, test_id=2, right=0, left=20, status=critical
+2026-02-10 14:31:33 - SUCCESS: session_id=145
+
+2026-02-10 14:31:50 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":3,"right_eye_score":40,"left_eye_score":0,"status":"critical"}
+
+2026-02-10 14:31:50 - Parsed data: profile_id=1, test_id=3, right=40, left=0, status=critical
+2026-02-10 14:31:50 - SUCCESS: session_id=146
+
+2026-02-10 14:32:06 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":4,"right_eye_score":20,"left_eye_score":60,"status":"critical"}
+
+2026-02-10 14:32:06 - Parsed data: profile_id=1, test_id=4, right=20, left=60, status=critical
+2026-02-10 14:32:06 - SUCCESS: session_id=147
+
+2026-02-10 14:32:25 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":5,"right_eye_score":40,"left_eye_score":40,"status":"critical"}
+
+2026-02-10 14:32:25 - Parsed data: profile_id=1, test_id=5, right=40, left=40, status=critical
+2026-02-10 14:32:25 - SUCCESS: session_id=148
+
+2026-02-10 14:32:42 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":6,"right_eye_score":40,"left_eye_score":40,"status":"critical"}
+
+2026-02-10 14:32:42 - Parsed data: profile_id=1, test_id=6, right=40, left=40, status=critical
+2026-02-10 14:32:42 - SUCCESS: session_id=149
+
+2026-02-10 14:46:30 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":1,"right_eye_score":20,"left_eye_score":20,"status":"critical"}
+
+2026-02-10 14:46:30 - Parsed data: profile_id=1, test_id=1, right=20, left=20, status=critical
+2026-02-10 14:46:30 - SUCCESS: session_id=150
+
+2026-02-10 14:46:49 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":2,"right_eye_score":20,"left_eye_score":20,"status":"critical"}
+
+2026-02-10 14:46:49 - Parsed data: profile_id=1, test_id=2, right=20, left=20, status=critical
+2026-02-10 14:46:49 - SUCCESS: session_id=151
+
+2026-02-10 14:47:06 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":3,"right_eye_score":20,"left_eye_score":60,"status":"critical"}
+
+2026-02-10 14:47:06 - Parsed data: profile_id=1, test_id=3, right=20, left=60, status=critical
+2026-02-10 14:47:06 - SUCCESS: session_id=152
+
+2026-02-10 14:47:26 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":4,"right_eye_score":40,"left_eye_score":40,"status":"critical"}
+
+2026-02-10 14:47:26 - Parsed data: profile_id=1, test_id=4, right=40, left=40, status=critical
+2026-02-10 14:47:26 - SUCCESS: session_id=153
+
+2026-02-10 14:47:44 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":5,"right_eye_score":0,"left_eye_score":40,"status":"critical"}
+
+2026-02-10 14:47:44 - Parsed data: profile_id=1, test_id=5, right=0, left=40, status=critical
+2026-02-10 14:47:44 - SUCCESS: session_id=154
+
+2026-02-10 14:48:13 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":6,"right_eye_score":100,"left_eye_score":100,"status":"normal"}
+
+2026-02-10 14:48:13 - Parsed data: profile_id=1, test_id=6, right=100, left=100, status=normal
+2026-02-10 14:48:13 - SUCCESS: session_id=155
+
+2026-02-10 15:23:32 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":1,"right_eye_score":20,"left_eye_score":80,"status":"attention"}
+
+2026-02-10 15:23:32 - Parsed data: profile_id=1, test_id=1, right=20, left=80, status=attention
+2026-02-10 15:23:32 - SUCCESS: session_id=156
+
+2026-02-10 15:23:58 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":2,"right_eye_score":80,"left_eye_score":60,"status":"normal"}
+
+2026-02-10 15:23:58 - Parsed data: profile_id=1, test_id=2, right=80, left=60, status=normal
+2026-02-10 15:23:58 - SUCCESS: session_id=157
+
+2026-02-10 15:24:22 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":3,"right_eye_score":40,"left_eye_score":20,"status":"critical"}
+
+2026-02-10 15:24:22 - Parsed data: profile_id=1, test_id=3, right=40, left=20, status=critical
+2026-02-10 15:24:22 - SUCCESS: session_id=158
+
+2026-02-10 15:24:38 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":4,"right_eye_score":20,"left_eye_score":20,"status":"critical"}
+
+2026-02-10 15:24:38 - Parsed data: profile_id=1, test_id=4, right=20, left=20, status=critical
+2026-02-10 15:24:38 - SUCCESS: session_id=159
+
+2026-02-10 15:24:56 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":5,"right_eye_score":60,"left_eye_score":40,"status":"attention"}
+
+2026-02-10 15:24:56 - Parsed data: profile_id=1, test_id=5, right=60, left=40, status=attention
+2026-02-10 15:24:56 - SUCCESS: session_id=160
+
+2026-02-10 15:25:22 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":6,"right_eye_score":60,"left_eye_score":40,"status":"attention"}
+
+2026-02-10 15:25:22 - Parsed data: profile_id=1, test_id=6, right=60, left=40, status=attention
+2026-02-10 15:25:22 - SUCCESS: session_id=161
+
+2026-02-10 16:00:29 - Request received
+Method: POST
+Raw data: {"profile_id":1,"test_id":1,"right_eye_score":60,"left_eye_score":60,"status":"attention"}
+
+2026-02-10 16:00:29 - Parsed data: profile_id=1, test_id=1, right=60, left=60, status=attention
+2026-02-10 16:00:29 - SUCCESS: session_id=162
+
